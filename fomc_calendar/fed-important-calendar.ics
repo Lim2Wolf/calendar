@@ -1,0 +1,1286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Codex//Fed Important Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fed Important Dates
+X-WR-CALDESC:FOMC meetings, decisions, press conferences, minutes, SEP markers, and blackout periods.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20260127-20260128@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260129
+SUMMARY:Fed FOMC Meeting
+DESCRIPTION:FOMC meeting: 2026-01-27 to 2026-01-28. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20260128@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260128T140000
+DTEND;TZID=America/New_York:20260128T141500
+SUMMARY:Fed FOMC Decision / Statement
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20260128@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260128T143000
+DTEND;TZID=America/New_York:20260128T153000
+SUMMARY:Fed Chair Press Conference
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20260218@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260218T140000
+DTEND;TZID=America/New_York:20260218T141500
+SUMMARY:Fed FOMC Minutes
+DESCRIPTION:Minutes for the 2026-01-27 to 2026-01-28 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20260117-20260129@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260130
+SUMMARY:Fed FOMC Blackout Period
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20260317-20260318@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260319
+SUMMARY:Fed FOMC Meeting (SEP)
+DESCRIPTION:FOMC meeting: 2026-03-17 to 2026-03-18. This meeting is associated with the Summary of Economic Projections. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (SEP)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20260318@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260318T140000
+DTEND;TZID=America/New_York:20260318T141500
+SUMMARY:Fed FOMC Decision / Statement + SEP
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. SEP projection materials are associated with this meeting. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement + SEP
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20260318@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260318T143000
+DTEND;TZID=America/New_York:20260318T153000
+SUMMARY:Fed Chair Press Conference
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20260408@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260408T140000
+DTEND;TZID=America/New_York:20260408T141500
+SUMMARY:Fed FOMC Minutes
+DESCRIPTION:Minutes for the 2026-03-17 to 2026-03-18 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20260307-20260319@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260320
+SUMMARY:Fed FOMC Blackout Period
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20260428-20260429@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260430
+SUMMARY:Fed FOMC Meeting
+DESCRIPTION:FOMC meeting: 2026-04-28 to 2026-04-29. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20260429@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260429T140000
+DTEND;TZID=America/New_York:20260429T141500
+SUMMARY:Fed FOMC Decision / Statement
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20260429@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260429T143000
+DTEND;TZID=America/New_York:20260429T153000
+SUMMARY:Fed Chair Press Conference
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20260520@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260520T140000
+DTEND;TZID=America/New_York:20260520T141500
+SUMMARY:Fed FOMC Minutes
+DESCRIPTION:Minutes for the 2026-04-28 to 2026-04-29 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20260418-20260430@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260501
+SUMMARY:Fed FOMC Blackout Period
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20260616-20260617@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260618
+SUMMARY:Fed FOMC Meeting (SEP)
+DESCRIPTION:FOMC meeting: 2026-06-16 to 2026-06-17. This meeting is associated with the Summary of Economic Projections. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (SEP)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20260617@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260617T140000
+DTEND;TZID=America/New_York:20260617T141500
+SUMMARY:Fed FOMC Decision / Statement + SEP
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. SEP projection materials are associated with this meeting. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement + SEP
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20260617@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260617T143000
+DTEND;TZID=America/New_York:20260617T153000
+SUMMARY:Fed Chair Press Conference
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20260708@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260708T140000
+DTEND;TZID=America/New_York:20260708T141500
+SUMMARY:Fed FOMC Minutes
+DESCRIPTION:Minutes for the 2026-06-16 to 2026-06-17 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20260606-20260618@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260619
+SUMMARY:Fed FOMC Blackout Period
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20260728-20260729@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260730
+SUMMARY:Fed FOMC Meeting
+DESCRIPTION:FOMC meeting: 2026-07-28 to 2026-07-29. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20260729@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260729T140000
+DTEND;TZID=America/New_York:20260729T141500
+SUMMARY:Fed FOMC Decision / Statement
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20260729@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260729T143000
+DTEND;TZID=America/New_York:20260729T153000
+SUMMARY:Fed Chair Press Conference
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20260819@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260819T140000
+DTEND;TZID=America/New_York:20260819T141500
+SUMMARY:Fed FOMC Minutes
+DESCRIPTION:Minutes for the 2026-07-28 to 2026-07-29 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20260718-20260730@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260731
+SUMMARY:Fed FOMC Blackout Period
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20260915-20260916@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260917
+SUMMARY:Fed FOMC Meeting (SEP)
+DESCRIPTION:FOMC meeting: 2026-09-15 to 2026-09-16. This meeting is associated with the Summary of Economic Projections. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (SEP)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20260916@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260916T140000
+DTEND;TZID=America/New_York:20260916T141500
+SUMMARY:Fed FOMC Decision / Statement + SEP
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. SEP projection materials are associated with this meeting. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement + SEP
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20260916@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20260916T143000
+DTEND;TZID=America/New_York:20260916T153000
+SUMMARY:Fed Chair Press Conference
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20261007@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20261007T140000
+DTEND;TZID=America/New_York:20261007T141500
+SUMMARY:Fed FOMC Minutes
+DESCRIPTION:Minutes for the 2026-09-15 to 2026-09-16 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20260905-20260917@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260918
+SUMMARY:Fed FOMC Blackout Period
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20261027-20261028@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261029
+SUMMARY:Fed FOMC Meeting
+DESCRIPTION:FOMC meeting: 2026-10-27 to 2026-10-28. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20261028@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20261028T140000
+DTEND;TZID=America/New_York:20261028T141500
+SUMMARY:Fed FOMC Decision / Statement
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20261028@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20261028T143000
+DTEND;TZID=America/New_York:20261028T153000
+SUMMARY:Fed Chair Press Conference
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20261118@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20261118T140000
+DTEND;TZID=America/New_York:20261118T141500
+SUMMARY:Fed FOMC Minutes
+DESCRIPTION:Minutes for the 2026-10-27 to 2026-10-28 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20261017-20261029@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261030
+SUMMARY:Fed FOMC Blackout Period
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20261208-20261209@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261210
+SUMMARY:Fed FOMC Meeting (SEP)
+DESCRIPTION:FOMC meeting: 2026-12-08 to 2026-12-09. This meeting is associated with the Summary of Economic Projections. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (SEP)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20261209@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T141500
+SUMMARY:Fed FOMC Decision / Statement + SEP
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. SEP projection materials are associated with this meeting. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement + SEP
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20261209@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20261209T143000
+DTEND;TZID=America/New_York:20261209T153000
+SUMMARY:Fed Chair Press Conference
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20261230@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T141500
+SUMMARY:Fed FOMC Minutes
+DESCRIPTION:Minutes for the 2026-12-08 to 2026-12-09 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20261128-20261210@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261211
+SUMMARY:Fed FOMC Blackout Period
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20270126-20270127@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:Fed FOMC Meeting (Tentative)
+DESCRIPTION:FOMC meeting: 2027-01-26 to 2027-01-27. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20270127@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270127T140000
+DTEND;TZID=America/New_York:20270127T141500
+SUMMARY:Fed FOMC Decision / Statement (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20270127@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270127T143000
+DTEND;TZID=America/New_York:20270127T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20270217@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270217T140000
+DTEND;TZID=America/New_York:20270217T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2027-01-26 to 2027-01-27 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20270116-20270128@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20270316-20270317@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Fed FOMC Meeting (SEP) (Tentative)
+DESCRIPTION:FOMC meeting: 2027-03-16 to 2027-03-17. This meeting is associated with the Summary of Economic Projections. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,SEP,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (SEP) (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20270317@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270317T140000
+DTEND;TZID=America/New_York:20270317T141500
+SUMMARY:Fed FOMC Decision / Statement + SEP (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. SEP projection materials are associated with this meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement + SEP (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20270317@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270317T143000
+DTEND;TZID=America/New_York:20270317T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20270407@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270407T140000
+DTEND;TZID=America/New_York:20270407T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2027-03-16 to 2027-03-17 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20270306-20270318@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270319
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20270427-20270428@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Fed FOMC Meeting (Tentative)
+DESCRIPTION:FOMC meeting: 2027-04-27 to 2027-04-28. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20270428@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270428T140000
+DTEND;TZID=America/New_York:20270428T141500
+SUMMARY:Fed FOMC Decision / Statement (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20270428@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270428T143000
+DTEND;TZID=America/New_York:20270428T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20270519@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270519T140000
+DTEND;TZID=America/New_York:20270519T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2027-04-27 to 2027-04-28 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20270417-20270429@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270430
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20270608-20270609@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:Fed FOMC Meeting (SEP) (Tentative)
+DESCRIPTION:FOMC meeting: 2027-06-08 to 2027-06-09. This meeting is associated with the Summary of Economic Projections. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,SEP,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (SEP) (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20270609@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270609T140000
+DTEND;TZID=America/New_York:20270609T141500
+SUMMARY:Fed FOMC Decision / Statement + SEP (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. SEP projection materials are associated with this meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement + SEP (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20270609@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270609T143000
+DTEND;TZID=America/New_York:20270609T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20270630@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270630T140000
+DTEND;TZID=America/New_York:20270630T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2027-06-08 to 2027-06-09 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20270529-20270610@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270611
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20270727-20270728@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270729
+SUMMARY:Fed FOMC Meeting (Tentative)
+DESCRIPTION:FOMC meeting: 2027-07-27 to 2027-07-28. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20270728@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270728T140000
+DTEND;TZID=America/New_York:20270728T141500
+SUMMARY:Fed FOMC Decision / Statement (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20270728@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270728T143000
+DTEND;TZID=America/New_York:20270728T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20270818@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270818T140000
+DTEND;TZID=America/New_York:20270818T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2027-07-27 to 2027-07-28 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20270717-20270729@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270730
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20270914-20270915@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:Fed FOMC Meeting (SEP) (Tentative)
+DESCRIPTION:FOMC meeting: 2027-09-14 to 2027-09-15. This meeting is associated with the Summary of Economic Projections. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,SEP,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (SEP) (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20270915@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270915T140000
+DTEND;TZID=America/New_York:20270915T141500
+SUMMARY:Fed FOMC Decision / Statement + SEP (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. SEP projection materials are associated with this meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement + SEP (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20270915@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20270915T143000
+DTEND;TZID=America/New_York:20270915T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20271006@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20271006T140000
+DTEND;TZID=America/New_York:20271006T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2027-09-14 to 2027-09-15 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20270904-20270916@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270917
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20271026-20271027@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:Fed FOMC Meeting (Tentative)
+DESCRIPTION:FOMC meeting: 2027-10-26 to 2027-10-27. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20271027@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20271027T140000
+DTEND;TZID=America/New_York:20271027T141500
+SUMMARY:Fed FOMC Decision / Statement (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20271027@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20271027T143000
+DTEND;TZID=America/New_York:20271027T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20271117@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20271117T140000
+DTEND;TZID=America/New_York:20271117T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2027-10-26 to 2027-10-27 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20271016-20271028@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271029
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20271207-20271208@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271209
+SUMMARY:Fed FOMC Meeting (SEP) (Tentative)
+DESCRIPTION:FOMC meeting: 2027-12-07 to 2027-12-08. This meeting is associated with the Summary of Economic Projections. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,SEP,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (SEP) (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20271208@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20271208T140000
+DTEND;TZID=America/New_York:20271208T141500
+SUMMARY:Fed FOMC Decision / Statement + SEP (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. SEP projection materials are associated with this meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement,SEP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement + SEP (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20271208@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20271208T143000
+DTEND;TZID=America/New_York:20271208T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20271229@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20271229T140000
+DTEND;TZID=America/New_York:20271229T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2027-12-07 to 2027-12-08 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20271127-20271209@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271210
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-meeting-20280125-20280126@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280127
+SUMMARY:Fed FOMC Meeting (Tentative)
+DESCRIPTION:FOMC meeting: 2028-01-25 to 2028-01-26. Future FOMC dates are tentative until confirmed by the Federal Reserve. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Tentative
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Meeting (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-decision-20280126@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20280126T140000
+DTEND;TZID=America/New_York:20280126T141500
+SUMMARY:Fed FOMC Decision / Statement (Tentative)
+DESCRIPTION:FOMC policy statement release time is normally 2:00 p.m. Eastern Time. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Statement
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Decision / Statement (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-press-conference-20280126@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20280126T143000
+DTEND;TZID=America/New_York:20280126T153000
+SUMMARY:Fed Chair Press Conference (Tentative)
+DESCRIPTION:FOMC press conference placeholder at 2:30 p.m. Eastern Time\, based on the Federal Reserve calendar pattern. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Press Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Chair Press Conference (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-minutes-20280216@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;TZID=America/New_York:20280216T140000
+DTEND;TZID=America/New_York:20280216T141500
+SUMMARY:Fed FOMC Minutes (Tentative)
+DESCRIPTION:Minutes for the 2028-01-25 to 2028-01-26 FOMC meeting. The Federal Reserve states that minutes of regularly scheduled meetings are released three weeks after the policy decision. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Minutes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Minutes (Tentative)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-fomc-blackout-20280115-20280127@codex.local
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280128
+SUMMARY:Fed FOMC Blackout Period (Tentative)
+DESCRIPTION:FOMC blackout period begins at 12:00 a.m. Eastern Time the second Saturday before a meeting and ends at 11:59 p.m. Eastern Time the day after a meeting. Future dates remain tentative until confirmed. Source: https://www.federalreserve.gov/monetarypolicy/files/fomc-blackout-period-calendar.pdf
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+CATEGORIES:FOMC,Federal Reserve,Blackout
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed FOMC Blackout Period (Tentative)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
